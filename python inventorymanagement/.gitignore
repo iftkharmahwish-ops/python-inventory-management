@@ -1,0 +1,4 @@
+node_modeles/
+venv/
+.env
+__pycache__/
